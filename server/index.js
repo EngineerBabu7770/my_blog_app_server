@@ -12,7 +12,6 @@ const nodemailer = require('nodemailer');
 const multer = require('multer');
 const fs = require('fs');
 const SecretKey = "ghfhdywgedv";
-mongoose.connect('REDACTED_MONGODB_URI');
 const app = express();
 app.use(express.json());
 app.use(cookieParser());
